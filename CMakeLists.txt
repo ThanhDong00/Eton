@@ -8,5 +8,9 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)   # tạo file cho clangd
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
 qt_standard_project_setup()
 
-qt_add_executable(eton src/main.cpp)
+qt_add_executable(eton
+  src/main.cpp
+  src/mainwindow.h
+  src/mainwindow.cpp
+)
 target_link_libraries(eton PRIVATE Qt6::Widgets)
