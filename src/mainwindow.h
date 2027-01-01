@@ -1,8 +1,10 @@
 #pragma once
 #include <qmainwindow.h>
+#include <qplaintextedit.h>
 #include <qtabwidget.h>
 
 class QTabWidget;
+class QPlainTextEdit;
 
 class MainWindow : public QMainWindow {
 public:
@@ -15,4 +17,7 @@ private:
   // pointer to array tabs
   QTabWidget *m_tabs;
   int m_untitledCount = 0;
+
+  void setupMenus();
+  QPlainTextEdit *currentEditor() const;
 };
